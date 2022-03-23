@@ -14,16 +14,17 @@ We would like to create user documentation from scratch using one of the most us
 
 ## Scope of the project
 This project aims to achieve the following goals by the end of the Google Season of Docs period. 
-Create an architecture for the FOSSology user documentation and decide on the categories, chapters, and topics.
-Decide on a possible candidate for a documentation framework. 
-Research and write clear and rich documentation keeping in mind the technical expertise of the users.
-Possible pages: Onboarding docs, How-to guides, FOSSology modules description, contribution guides, etc.
-Incorporate feedback from the FOSSology community into the documentation.
-Out of scope
-Internationalization of the documentation
-Improving the wiki pages
-Any other contribution made to the projects
-Our first goal is to create good user documentation so we are keeping tutorials out of the scope.
+- Create an architecture for the FOSSology user documentation and decide on the categories, chapters, and topics.
+- Decide on a possible candidate for a documentation framework. 
+- Research and write clear and rich documentation keeping in mind the technical expertise of the users.
+- Possible pages: Onboarding docs, How-to guides, FOSSology modules description, contribution guides, etc.
+- Incorporate feedback from the FOSSology community into the documentation.
+
+### Out of scope
+- Internationalization of the documentation
+- Improving the wiki pages
+- Any other contribution made to the projects
+- Our first goal is to create good user documentation so we are keeping tutorials out of the scope.
 
 ## Measuring the project success
 We are aiming for two technical writers to join us and complete most of the documentation during a period of four months. We will track the project success using open source workflow (issue->pull request->merge) and the amount of work completed. For the least, we aim to achieve the following milestones for the project to be consisted successful:
