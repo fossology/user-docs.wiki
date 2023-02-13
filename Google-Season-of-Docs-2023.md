@@ -9,7 +9,7 @@ The FOSSology project aims to participate in the upcoming Google Season of Docs 
 
 # Interested in Application? 
 
-- Add your details in the [Google/Season-of-Docs](https://github.com/google/season-of-docs/blob/main/2022-participants/interested-technical-writers.md) repository.
+- Add your details in the [Google/Season-of-Docs](https://github.com/google/season-of-docs/blob/main/2023-participants/interested-technical-writers.md) repository.
 - Join our [slack channel](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY) and express your interest in the channel.
 - Explore FOSSology: https://github.com/fossology/fossology
 
