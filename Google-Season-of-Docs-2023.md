@@ -18,6 +18,7 @@ The FOSSology project aims to participate in the upcoming Google Season of Docs 
 Interested in becoming a mentor? Please reach out to us!
 
 - [Avinal Kumar](https://github.com/avinal)
+- [Gaurav Mishra](https://github.com/gmishx)
 
 # About the project
 
