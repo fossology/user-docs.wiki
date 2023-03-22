@@ -19,6 +19,7 @@ Interested in becoming a mentor? Please reach out to us!
 
 - [Avinal Kumar](https://github.com/avinal)
 - [Gaurav Mishra](https://github.com/gmishx)
+- Katharina Ettinger
 
 # About the project
 
